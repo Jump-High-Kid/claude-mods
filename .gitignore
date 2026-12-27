@@ -1,3 +1,9 @@
 # 엔진이 로드할 때 생성하는 타입 (빌드마다 다름)
 plugins/*/.claude-plugin/types/
 .DS_Store
+
+# .env 모든 변형 차단 — 견본만 허용 (2026-12-26 전 repo 비밀값 재발 방지)
+.env*
+!.env.example
+!.env.sample
+!.env.template
